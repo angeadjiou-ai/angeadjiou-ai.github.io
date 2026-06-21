@@ -1,0 +1,85 @@
+/* ------ Réinitialisation de base ------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Fond de la page (dégradé léger) */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: 'Montserrat', sans-serif;
+    /* Centre la carte verticalement et horizontalement */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* toute la hauteur de l'écran */
+}
+
+/* ------ La carte elle-même ------ */
+.carte {
+    background: white;
+    border-radius: 20px; /* coins arrondis */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2); /* ombre portée */
+    padding: 40px;
+    text-align: center;
+    max-width: 400px; /* largeur max, s'adapte sur mobile */
+    width: 90%;
+}
+
+/* Photo de profil : ronde */
+.photo-profil {
+    width: 120px;
+    height: 120px;
+    object-fit: cover; /* recadre l'image pour remplir le cercle */
+    border-radius: 50%;
+    border: 4px solid #667eea; /* petite bordure colorée */
+    margin-bottom: 20px;
+}
+
+/* Titre et métier */
+h1 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.metier {
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Bio */
+.bio {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 0.95em;
+}
+
+/* Conteneur des liens */
+.liens {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* espace entre les boutons */
+    flex-wrap: wrap; /* passe à la ligne si besoin sur petit écran */
+}
+
+/* Style des liens = boutons */
+.liens a {
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px; /* boutons très arrondis */
+    font-weight: bold;
+    font-size: 0.9em;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.liens a:hover {
+    background: #764ba2;
+    transform: scale(1.05); /* léger zoom au survol */
+}
